@@ -1,5 +1,5 @@
 require("@nomicfoundation/hardhat-toolbox");
-import "@oasisprotocol/sapphire-hardhat";
+require("@oasisprotocol/sapphire-hardhat");
 
 const accounts = process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : {
   mnemonic: "test test test test test test test test test test test junk",
